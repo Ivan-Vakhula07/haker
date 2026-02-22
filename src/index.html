@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Hacker Terminal Perfecto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="main-layout">
+    <div class="top-row">
+        <div class="panel log-window">
+            <div class="tag">SYSTEM_STREAM</div>
+            <div id="log-container"></div>
+        </div>
+        <div class="panel matrix-window">
+            <div class="tag">KERNEL_ENCRYPTION</div>
+            <canvas id="matrix-canvas"></canvas>
+        </div>
+    </div>
+
+    <div class="bottom-grid">
+        <div class="panel">
+            <div class="tag-green">NETWORK_LOAD</div>
+            <div class="bars" id="bars1"></div>
+        </div>
+        <div class="panel">
+            <div class="tag-green">CPU_ANALYTICS</div>
+            <div class="bars" id="bars2"></div>
+        </div>
+        <div class="panel">
+            <div class="tag-green">DATA_PACKETS</div>
+            <div class="bars" id="bars3"></div>
+        </div>
+        <div class="panel">
+            <div class="tag-green">OSCILLOSCOPE</div>
+            <canvas id="wave-canvas"></canvas>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
